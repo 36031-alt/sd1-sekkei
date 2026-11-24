@@ -72,3 +72,11 @@ sequenceDiagram
                  9:56 am
                  9:57 am
                  9:58 am
+
+                 git add .
+                 git status
+                 git commit -m "ここにテキストを入力"
+                 git log --oneline
+                 git diff (前回までの変更履歴との差分)
+                 git restore  (変更履歴を取り消す)
+                 git restore --staged "ファイル名"(addする前の状態に戻す)
