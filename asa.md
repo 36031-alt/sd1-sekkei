@@ -1,4 +1,3 @@
-水野晄希の朝
 
 ```mermaid
 flowchart TD
