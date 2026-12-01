@@ -80,3 +80,4 @@ sequenceDiagram
                  git diff (前回までの変更履歴との差分)
                  git restore  (変更履歴を取り消す)
                  git restore --staged "ファイル名"(addする前の状態に戻す)
+                 gitをgithubサイトとリポジトリとして連携。
